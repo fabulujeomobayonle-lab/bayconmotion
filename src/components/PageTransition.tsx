@@ -1,10 +1,20 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { sound } from "./SoundSystem";
 
 export function PageTransitionTrigger({ pathname }: { pathname: string }) {
   const [isTransitioning, setIsTransitioning] = useState(false);
+  const lastPathname = useRef<string | null>(null);
 
   useEffect(() => {
+    // Skip shutter transition on initial app mount so the Baycon opening animation plays cleanly
+    if (lastPathname.current === null) {
+      lastPathname.current = pathname;
+      return;
+    }
+
+    if (lastPathname.current === pathname) return;
+    lastPathname.current = pathname;
+
     setIsTransitioning(true);
     sound.playShutter();
 

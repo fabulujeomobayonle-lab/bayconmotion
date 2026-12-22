@@ -1,8 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { CyberBackground } from "@/components/CyberBackground";
-import { CyberCursor } from "@/components/CyberCursor";
 import { PageTransitionTrigger } from "@/components/PageTransition";
 import { BeforeAfterSlider } from "@/components/BeforeAfterSlider";
 import { sound } from "@/components/SoundSystem";
@@ -60,8 +58,7 @@ function HomePage() {
 
   return (
     <div className="relative min-h-screen bg-background text-foreground overflow-x-hidden selection:bg-primary selection:text-black">
-      <CyberBackground />
-      <CyberCursor />
+      <div className="baycon-ambient-bg pointer-events-none fixed inset-0 z-0" aria-hidden="true" />
       <Navbar />
       <PageTransitionTrigger pathname="/" />
 

@@ -13,7 +13,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Toaster } from "@/components/ui/sonner";
 import { MusicPlayer } from "@/components/MusicPlayer";
-import { Floating3DObjects } from "@/components/Floating3DObjects";
+import { BayconIntro } from "@/components/BayconIntro";
 
 function NotFoundComponent() {
   return (
@@ -130,7 +130,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
-      <Floating3DObjects />
+      <BayconIntro />
       <MusicPlayer />
       <Toaster theme="dark" position="top-center" richColors />
     </QueryClientProvider>
