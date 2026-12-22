@@ -5,7 +5,7 @@ import { PageTransitionTrigger } from "@/components/PageTransition";
 import { BeforeAfterSlider } from "@/components/BeforeAfterSlider";
 import { sound } from "@/components/SoundSystem";
 import { useState, useEffect } from "react";
-import { Play, Sparkles, Zap, Flame, Shield, ArrowRight, Star, Film, Sliders, CheckCircle2, TrendingUp } from "lucide-react";
+import { Play, Sparkles, Zap, Flame, Shield, ArrowRight, ArrowUpRight, Mail, MessageCircle, Star, Film, Sliders, CheckCircle2, TrendingUp } from "lucide-react";
 import { VideoModal, type ProjectData } from "@/components/VideoModal";
 import { PastClientsSection } from "@/components/PastClientsSection";
 import { getLocalWorks, isValidWork, getLocalPastClients, decodePastClientWork, type PastClient } from "@/utils/storage";
@@ -79,14 +79,130 @@ function HomePage() {
               <span className="text-emerald-400 font-semibold tracking-wider">24-48H TURNAROUND</span>
             </div>
 
-            {/* Kinetic Aesthetic Title */}
-            <h1 className="font-aesthetic text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight leading-[0.92] text-foreground max-w-5xl uppercase font-black">
-              RAW FOOTAGE <span className="font-editorial italic font-normal tracking-normal lowercase text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-pink-400 to-cyan-300">in.</span> <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-pink-500 to-cyan-400 drop-shadow-[0_0_40px_rgba(255,0,60,0.8)]">
-                VIRAL EDIT <span className="font-editorial italic font-normal tracking-normal lowercase text-cyan-300">out.</span>
-              </span> <br />
-              STOP THE <span className="font-editorial italic font-normal tracking-normal lowercase text-white">scroll.</span>
+            {/* Brand Name & Direct Contact / Social Hub */}
+            <h1 className="font-aesthetic text-5xl sm:text-7xl md:text-8xl tracking-tight leading-none text-foreground uppercase font-black">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-pink-500 to-cyan-400 drop-shadow-[0_0_40px_rgba(255,0,60,0.55)]">
+                BAYCON
+              </span>
             </h1>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 w-full max-w-4xl text-left">
+              {/* Email */}
+              <a
+                href="mailto:fabulujeomobayonle@gmail.com"
+                onMouseEnter={() => sound.playClick(700)}
+                className="group flex items-center gap-3.5 rounded-2xl border border-primary/35 bg-card/70 px-4 py-3.5 backdrop-blur-xl transition-all hover:border-primary/80 hover:bg-primary/10 hover:-translate-y-0.5"
+              >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/15 border border-primary/40 text-primary">
+                  <Mail className="h-5 w-5" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="font-mono text-[10px] font-bold uppercase tracking-widest text-primary">Email</div>
+                  <div className="truncate text-xs sm:text-sm font-semibold text-white">fabulujeomobayonle@gmail.com</div>
+                </div>
+                <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />
+              </a>
+
+              {/* WhatsApp */}
+              <a
+                href="https://wa.me/2347040178726"
+                target="_blank"
+                rel="noopener noreferrer"
+                onMouseEnter={() => sound.playClick(700)}
+                className="group flex items-center gap-3.5 rounded-2xl border border-emerald-500/35 bg-card/70 px-4 py-3.5 backdrop-blur-xl transition-all hover:border-emerald-400/80 hover:bg-emerald-500/10 hover:-translate-y-0.5"
+              >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 border border-emerald-400/40 text-emerald-400">
+                  <MessageCircle className="h-5 w-5" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="font-mono text-[10px] font-bold uppercase tracking-widest text-emerald-400">WhatsApp</div>
+                  <div className="truncate text-xs sm:text-sm font-semibold text-white">+234 704 017 8726</div>
+                </div>
+                <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-emerald-400" />
+              </a>
+
+              {/* Instagram */}
+              <a
+                href="https://www.instagram.com/bayc_nvisuals"
+                target="_blank"
+                rel="noopener noreferrer"
+                onMouseEnter={() => sound.playClick(700)}
+                className="group flex items-center gap-3.5 rounded-2xl border border-pink-500/35 bg-card/70 px-4 py-3.5 backdrop-blur-xl transition-all hover:border-pink-400/80 hover:bg-pink-500/10 hover:-translate-y-0.5"
+              >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-pink-500/15 border border-pink-400/40 text-pink-400">
+                  <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="font-mono text-[10px] font-bold uppercase tracking-widest text-pink-400">Instagram</div>
+                  <div className="truncate text-xs sm:text-sm font-semibold text-white">@bayc_nvisuals</div>
+                </div>
+                <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-pink-400" />
+              </a>
+
+              {/* TikTok */}
+              <a
+                href="https://www.tiktok.com/@bayconcreates"
+                target="_blank"
+                rel="noopener noreferrer"
+                onMouseEnter={() => sound.playClick(700)}
+                className="group flex items-center gap-3.5 rounded-2xl border border-cyan-400/35 bg-card/70 px-4 py-3.5 backdrop-blur-xl transition-all hover:border-cyan-300/80 hover:bg-cyan-500/10 hover:-translate-y-0.5"
+              >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-cyan-500/15 border border-cyan-400/40 text-cyan-300">
+                  <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                  </svg>
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="font-mono text-[10px] font-bold uppercase tracking-widest text-cyan-300">TikTok</div>
+                  <div className="truncate text-xs sm:text-sm font-semibold text-white">@bayconcreates</div>
+                </div>
+                <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-cyan-300" />
+              </a>
+
+              {/* LinkedIn */}
+              <a
+                href="https://www.linkedin.com/in/baycon-video-editor-a4035b410"
+                target="_blank"
+                rel="noopener noreferrer"
+                onMouseEnter={() => sound.playClick(700)}
+                className="group flex items-center gap-3.5 rounded-2xl border border-sky-400/35 bg-card/70 px-4 py-3.5 backdrop-blur-xl transition-all hover:border-sky-300/80 hover:bg-sky-500/10 hover:-translate-y-0.5"
+              >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-500/15 border border-sky-400/40 text-sky-400">
+                  <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="font-mono text-[10px] font-bold uppercase tracking-widest text-sky-400">LinkedIn</div>
+                  <div className="truncate text-xs sm:text-sm font-semibold text-white">baycon-video-editor</div>
+                </div>
+                <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-sky-400" />
+              </a>
+
+              {/* X (Twitter) */}
+              <a
+                href="https://x.com/Baycon48"
+                target="_blank"
+                rel="noopener noreferrer"
+                onMouseEnter={() => sound.playClick(700)}
+                className="group flex items-center gap-3.5 rounded-2xl border border-white/20 bg-card/70 px-4 py-3.5 backdrop-blur-xl transition-all hover:border-white/60 hover:bg-white/10 hover:-translate-y-0.5"
+              >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10 border border-white/25 text-white">
+                  <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                  </svg>
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="font-mono text-[10px] font-bold uppercase tracking-widest text-slate-300">X (Twitter)</div>
+                  <div className="truncate text-xs sm:text-sm font-semibold text-white">@Baycon48</div>
+                </div>
+                <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white" />
+              </a>
+            </div>
 
             {/* Subtitle */}
             <p className="max-w-2xl text-base sm:text-lg text-slate-300 font-sans leading-relaxed">
