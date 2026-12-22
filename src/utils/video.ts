@@ -237,7 +237,7 @@ export function parseVideoUrl(
   // 7. FACEBOOK
   // Formats: https://www.facebook.com/.../videos/123 or https://fb.watch/xyz
   const fbMatch = clean.match(
-    /(?:facebook\.com\/(?:.+video\.php\?v=|watch\/\?v=|.+/videos\/)|fb\.watch\/)([\w.-]+)/i
+    /(?:facebook\.com\/(?:.+video\.php\?v=|watch\/\?v=|.+\/videos\/)|fb\.watch\/)([\w.-]+)/i
   );
   if (fbMatch) {
     return {
