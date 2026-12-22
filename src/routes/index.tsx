@@ -123,7 +123,7 @@ function HomePage() {
 
               {/* Instagram */}
               <a
-                href="https://www.instagram.com/bayc_nvisuals"
+                href="https://www.instagram.com/bayconvisuals"
                 target="_blank"
                 rel="noopener noreferrer"
                 onMouseEnter={() => sound.playClick(700)}
@@ -138,7 +138,7 @@ function HomePage() {
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="font-mono text-[10px] font-bold uppercase tracking-widest text-pink-400">Instagram</div>
-                  <div className="truncate text-xs sm:text-sm font-semibold text-white">@bayc_nvisuals</div>
+                  <div className="truncate text-xs sm:text-sm font-semibold text-white">@bayconvisuals</div>
                 </div>
                 <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-pink-400" />
               </a>
